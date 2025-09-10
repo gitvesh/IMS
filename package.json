@@ -1,0 +1,19 @@
+{
+  "name": "sports-equipment-inventory-1",
+  "version": "1.0.0",
+  "description": "## Overview This project is a simple Sports Equipment Inventory Management System built using HTML, CSS, and JavaScript for the frontend, and Node.js with Express.js for the backend. It allows an admin user to manage sports equipment records through a web interface.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0"
+  }
+}
+
+
