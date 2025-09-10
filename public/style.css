@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-box {
+    background: #fff;
+    padding: 32px 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 300px;
+}
+
+.form-box input, .form-box button {
+    padding: 8px;
+    font-size: 1rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.form-box button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background: #0056b3;
+}
+
+.error {
+    color: #d00;
+    font-size: 0.95em;
+    margin-top: 4px;
+}
+
+.dashboard-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 32px 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+#equipment-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+}
+
+#equipment-table th, #equipment-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+#equipment-table th {
+    background: #f0f0f0;
+}
+
+#equipment-table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+#equipment-table button {
+    margin-right: 6px;
+    padding: 4px 10px;
+    font-size: 0.95em;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+#equipment-table .edit-btn {
+    background: #ffc107;
+    color: #333;
+}
+
+#equipment-table .delete-btn {
+    background: #dc3545;
+    color: #fff;
+}
+
+/* ...existing code... */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #007bff;
+    color: #fff;
+    padding: 16px 32px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.25em;
+    font-weight: bold;
+}
+
+.logo {
+    font-size: 1.5em;
+}
+
+.logout-btn {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.logout-btn:hover {
+    background: #b71c1c;
+}
+
